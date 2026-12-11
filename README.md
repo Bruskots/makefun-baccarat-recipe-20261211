@@ -1,8 +1,8 @@
 # Baccarat Rouge 540 — Write the Home Recipe
 
-[![make.fun](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670.svg)](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
-[![rank](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/Bruskots/makefun-baccarat-recipe-20261211/rank.svg)](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/leaderboard)
-[![reward](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/Bruskots/makefun-baccarat-recipe-20261211/reward.svg)](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![make.fun](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670.svg)](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/Bruskots/makefun-baccarat-recipe-20261211/rank.svg)](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/leaderboard)
+[![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/Bruskots/makefun-baccarat-recipe-20261211/reward.svg)](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
 An entry for the [make.fun](https://make.fun/c/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670) bounty **"Baccarat Rouge 540: Write the Home Recipe"** ($2 prize).
 
